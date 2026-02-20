@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --c-evergreen: #0B2B26;
+  --c-charcoal: #1F2933;
+  --c-limestone: #F5F3EF;
+  --c-copper: #B46A3C;
+  --c-sage: #7A9B86;
+
+  --background: var(--c-limestone);
+  --foreground: var(--c-charcoal);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: color-mix(in oklab, var(--c-copper), white 65%);
+}
